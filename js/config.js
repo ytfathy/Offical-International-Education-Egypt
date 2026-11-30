@@ -49,6 +49,7 @@ window.IEE_CONFIG = {
   subjects: [
     { key: "math",    name: "Mathematics",    nameAr: "الرياضيات",       color: "#1E5BFF", icon: "math" },
     { key: "science", name: "Science",        nameAr: "العلوم",          color: "#139E58", icon: "science" },
+    { key: "english", name: "English",        nameAr: "اللغة الإنجليزية", color: "#E5303C", icon: "english" },
     { key: "social",  name: "Social Studies", nameAr: "الدراسات الاجتماعية", color: "#EF7D12", icon: "social" },
     { key: "german",  name: "German",         nameAr: "اللغة الألمانية",  color: "#D9A200", icon: "german" },
     { key: "arabic",  name: "Arabic",         nameAr: "اللغة العربية",    color: "#7A3FE0", icon: "arabic" },
@@ -98,6 +99,15 @@ window.IEE_CONFIG = {
       video: "assets/videos/g6-science.mp4",
       poster: "assets/videos/g6-science-poster.jpg",
       screenshots: ["assets/screens/g6-science-1.jpg", "assets/screens/g6-science-2.jpg", "assets/screens/g6-science-3.jpg"] },
+    { grade: "g6", subject: "english",
+      description: "Grade 6 English as an interactive program for building vocabulary, reading and grammar skills.",
+      benefits: ["Build vocabulary step by step", "Practise reading and grammar", "Check your answers as you go"],
+      // ⚠ Confirm description, benefits and features against the real app.
+      features: ["interactive", "practice"],
+      appUrl: "https://english-g6.vercel.app/",
+      video: "assets/videos/g6-english.mp4",
+      poster: "assets/videos/g6-english-poster.jpg",
+      screenshots: [] },
     { grade: "g6", subject: "arsocial",
       description: "Grade 6 Social Studies in Arabic for Term 1, built on the school textbook: interactive lessons with maps and read-aloud text, XP, badges and levels for every correct answer, and auto-graded assessments with an instant score and a model answer under each question.",
       benefits: ["Study each lesson through key facts, maps and read-aloud text", "Earn XP, badges and levels for every correct answer", "Get an instant score and a model answer for every question"],
@@ -202,7 +212,14 @@ window.IEE_CONFIG = {
       appUrl: "https://arabic-g8.vercel.app/",
       video: "assets/videos/g8-arabic.mp4",
       poster: "assets/videos/g8-arabic-poster.jpg",
-      screenshots: ["assets/screens/g8-arabic-1.jpg", "assets/screens/g8-arabic-2.jpg", "assets/screens/g8-arabic-3.jpg"] }
+      screenshots: ["assets/screens/g8-arabic-1.jpg", "assets/screens/g8-arabic-2.jpg", "assets/screens/g8-arabic-3.jpg"] },
+    { grade: "g8", subject: "quran",
+      description: "Grade 8 Quran as an interactive program for reading, listening and revising the required surahs.",
+      benefits: ["Listen to the required surahs", "Revise at your own pace", "Practise until you feel confident"],
+      // ⚠ Confirm description, benefits and features against the real app.
+      features: ["interactive", "audio", "practice"],
+      appUrl: "https://quran-g8.vercel.app/",
+      video: "", screenshots: [] }
   ],
 
   /* Verified figures only. Leave empty to show the program counts (always true). */

@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "quran-grade-6",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8765", "--directory", "C:/Users/HANKERZ/Desktop/all aaps iee/Quran Grade 6"],
+      "port": 8765
+    },
+    {
+      "name": "iee-site",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8766", "--directory", "C:/Users/HANKERZ/Desktop/all aaps iee/Offical International Education Egypt"],
+      "port": 8766
+    }
+  ]
+}
