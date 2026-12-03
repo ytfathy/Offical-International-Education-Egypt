@@ -177,6 +177,13 @@ window.IEE_CONFIG = {
       features: ["interactive", "visual", "quizzes", "feedback", "videos"],
       appUrl: "https://science-gr8.vercel.app/",
       video: "", screenshots: [] },
+    { grade: "g8", subject: "english",
+      description: "Grade 8 English as an interactive program for building vocabulary, reading and grammar skills.",
+      benefits: ["Build vocabulary step by step", "Practise reading and grammar", "Check your answers as you go"],
+      // ⚠ Confirm description, benefits and features against the real app.
+      features: ["interactive", "practice"],
+      appUrl: "https://english-gr8-final.vercel.app/",
+      video: "", screenshots: [] },
     { grade: "g8", subject: "arsocial",
       description: "Grade 8 Social Studies in Arabic, built entirely on the approved 2026/2027 Ministry textbook: interactive mind maps, clickable geography maps, smart feedback that grades meaning rather than memorisation, and a smart exam generator with instant analytics.",
       benefits: ["Explore geography through clickable interactive maps", "Get three-level feedback showing what each answer is missing", "Build custom exams and see results by lesson and skill"],
