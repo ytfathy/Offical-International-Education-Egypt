@@ -42,7 +42,8 @@ window.IEE_CONFIG = {
 
   grades: [
     { key: "g6", label: "Grade 6", short: "G6" },
-    { key: "g8", label: "Grade 8", short: "G8" }
+    { key: "g8", label: "Grade 8", short: "G8" },
+    { key: "g9", label: "Grade 9", short: "G9" }
   ],
 
   /* Each subject takes its colour from the rainbow lettering of the official logo. */
@@ -226,7 +227,18 @@ window.IEE_CONFIG = {
       // ⚠ Confirm description, benefits and features against the real app.
       features: ["interactive", "audio", "practice"],
       appUrl: "https://quran-g8.vercel.app/",
-      video: "", screenshots: [] }
+      video: "", screenshots: [] },
+
+    // GRADE 9
+    { grade: "g9", subject: "arabic",
+      description: "Grade 9 Arabic as an interactive program for practising grammar, reading and writing with instant correction.",
+      benefits: ["Practise every lesson interactively", "Know instantly whether each answer is right", "Revise before tests at your own pace"],
+      // ⚠ Confirm description, benefits and features against the real app.
+      features: ["interactive", "autocorrect", "practice"],
+      appUrl: "https://arabic-grade-9-final.vercel.app/",
+      video: "assets/videos/g9-arabic.mp4",
+      poster: "assets/videos/g9-arabic-poster.jpg",
+      screenshots: [] }
   ],
 
   /* Verified figures only. Leave empty to show the program counts (always true). */

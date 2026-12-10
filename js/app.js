@@ -467,7 +467,7 @@
   document.addEventListener("keydown", e => { if (e.key === "Escape" && links.classList.contains("open")) { setMenu(false); burger.focus(); } });
   addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY > 20), { passive: true });
 
-  const sections = ["home", "programs", "grade-6", "grade-8", "features", "about", "contact"].map(id => document.getElementById(id)).filter(Boolean);
+  const sections = ["home", "programs", "grade-6", "grade-8", "grade-9", "features", "about", "contact"].map(id => document.getElementById(id)).filter(Boolean);
   const navIO = new IntersectionObserver(es => {
     es.forEach(en => {
       if (!en.isIntersecting) return;
