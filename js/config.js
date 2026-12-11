@@ -41,6 +41,7 @@ window.IEE_CONFIG = {
   },
 
   grades: [
+    { key: "g5", label: "Grade 5", short: "G5" },
     { key: "g6", label: "Grade 6", short: "G6" },
     { key: "g8", label: "Grade 8", short: "G8" },
     { key: "g9", label: "Grade 9", short: "G9" }
@@ -81,6 +82,15 @@ window.IEE_CONFIG = {
      in the website brief — remove any feature a program does not include.
   ------------------------------------------------------------------------ */
   programs: [
+    // GRADE 5
+    { grade: "g5", subject: "arabic",
+      description: "Grade 5 Arabic as an interactive program for practising grammar, reading and writing with instant correction.",
+      benefits: ["Practise every lesson interactively", "Know instantly whether each answer is right", "Revise before tests at your own pace"],
+      // ⚠ Confirm description, benefits and features against the real app.
+      features: ["interactive", "autocorrect", "practice"],
+      appUrl: "https://arabic-g5.vercel.app/",
+      video: "", screenshots: [] },
+
     // GRADE 6
     { grade: "g6", subject: "math",
       description: "Grade 6 mathematics turned into guided, step-by-step practice that builds speed and confidence with numbers, shapes and problem solving.",

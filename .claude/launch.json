@@ -12,6 +12,12 @@
       "runtimeExecutable": "python",
       "runtimeArgs": ["-m", "http.server", "8766", "--directory", "C:/Users/HANKERZ/Desktop/all aaps iee/Offical International Education Egypt"],
       "port": 8766
+    },
+    {
+      "name": "iee-site-alt",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8790", "--directory", "C:/Users/HANKERZ/Desktop/all aaps iee/Offical International Education Egypt"],
+      "port": 8790
     }
   ]
 }
