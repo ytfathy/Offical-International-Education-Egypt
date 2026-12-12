@@ -68,8 +68,8 @@ button{font:inherit;cursor:pointer}
 .brand-txt b{font-weight:600;font-size:15px}
 .brand-txt small{font-size:13px;color:var(--cyan);font-weight:500}
 .links{display:flex;align-items:center;gap:2px;margin-inline-start:auto}
-.links a{position:relative;color:rgba(255,255,255,.82);text-decoration:none;font-size:14.5px;font-weight:500;padding:10px 11px;border-radius:8px;transition:color .2s}
-.links a::after{content:"";position:absolute;left:11px;right:11px;bottom:5px;height:2px;border-radius:2px;background:var(--cyan);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.links a{position:relative;color:rgba(255,255,255,.82);text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap;padding:10px 8px;border-radius:8px;transition:color .2s}
+.links a::after{content:"";position:absolute;left:8px;right:8px;bottom:5px;height:2px;border-radius:2px;background:var(--cyan);transform:scaleX(0);transform-origin:left;transition:transform .25s}
 .links a:hover,.links a.active{color:#fff}
 .links a:hover::after,.links a.active::after{transform:scaleX(1)}
 .links .nav-wa-m{display:none}
@@ -294,7 +294,7 @@ code{font-size:.92em;background:var(--sky2);padding:1px 6px;border-radius:5px;ov
 
 /* ---------- Footer ---------- */
 .foot{background:var(--navy);color:rgba(255,255,255,.78);padding:clamp(48px,6vw,80px) max(5vw,16px) 28px}
-.foot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(5,minmax(0,1fr));gap:32px}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(6,minmax(0,1fr));gap:32px}
 .foot-brand img{width:96px;height:96px}
 .foot-brand p{margin-top:16px;max-width:36ch;font-size:15px}
 .foot h4{color:#fff;font-size:16px;margin-bottom:12px}
@@ -396,12 +396,12 @@ button.shot:hover{transform:translateY(-3px)}
 @keyframes revealUp{from{opacity:0;transform:translateY(36px)}}
 
 /* ---------- Responsive ---------- */
-@media (max-width:1180px){
-  .links a{padding:10px 8px;font-size:14px}
-  .links a::after{left:8px;right:8px}
+@media (max-width:1280px){
+  .links a{padding:10px 7px;font-size:13.5px}
+  .links a::after{left:7px;right:7px}
   .brand-txt{display:none}
 }
-@media (max-width:1000px){
+@media (max-width:1040px){
   .burger{display:flex}
   .nav-wa{display:none}
   .brand-txt{display:flex}

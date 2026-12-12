@@ -44,7 +44,8 @@ window.IEE_CONFIG = {
     { key: "g5", label: "Grade 5", short: "G5" },
     { key: "g6", label: "Grade 6", short: "G6" },
     { key: "g8", label: "Grade 8", short: "G8" },
-    { key: "g9", label: "Grade 9", short: "G9" }
+    { key: "g9", label: "Grade 9", short: "G9" },
+    { key: "g10", label: "Grade 10", short: "G10" }
   ],
 
   /* Each subject takes its colour from the rainbow lettering of the official logo. */
@@ -248,7 +249,16 @@ window.IEE_CONFIG = {
       appUrl: "https://arabic-grade-9-final.vercel.app/",
       video: "assets/videos/g9-arabic.mp4",
       poster: "assets/videos/g9-arabic-poster.jpg",
-      screenshots: [] }
+      screenshots: [] },
+
+    // GRADE 10
+    { grade: "g10", subject: "arabic",
+      description: "Grade 10 Arabic as an interactive program for practising grammar, reading and writing with instant correction.",
+      benefits: ["Practise every lesson interactively", "Know instantly whether each answer is right", "Revise before tests at your own pace"],
+      // ⚠ Confirm description, benefits and features against the real app.
+      features: ["interactive", "autocorrect", "practice"],
+      appUrl: "https://arabic-g10.vercel.app/",
+      video: "", screenshots: [] }
   ],
 
   /* Verified figures only. Leave empty to show the program counts (always true). */
