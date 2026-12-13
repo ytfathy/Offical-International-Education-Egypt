@@ -85,12 +85,14 @@ window.IEE_CONFIG = {
   programs: [
     // GRADE 5
     { grade: "g5", subject: "arabic",
-      description: "Grade 5 Arabic as an interactive program for practising grammar, reading and writing with instant correction.",
-      benefits: ["Practise every lesson interactively", "Know instantly whether each answer is right", "Revise before tests at your own pace"],
-      // ⚠ Confirm description, benefits and features against the real app.
-      features: ["interactive", "autocorrect", "practice"],
+      description: "Arabic Master for Grade 5, Term 1: 57 lessons organised by branch, each with its text, a simplified explanation, vocabulary, an infographic and read-aloud audio, plus 13 weeks of assessments with 781 questions, instant correction, an exam builder and a report after every exam.",
+      benefits: ["Understand each lesson through a simple explanation and an infographic", "Get instant correction with the model answer", "Build your own exam, then practise again from your mistakes notebook"],
+      // Features below are confirmed by the program's promotional video.
+      features: ["interactive", "visual", "audio", "autocorrect", "feedback", "quizzes", "practice", "progress"],
       appUrl: "https://arabic-g5.vercel.app/",
-      video: "", screenshots: [] },
+      video: "assets/videos/g5-arabic.mp4",
+      poster: "assets/videos/g5-arabic-poster.jpg",
+      screenshots: ["assets/screens/g5-arabic-1.jpg", "assets/screens/g5-arabic-2.jpg", "assets/screens/g5-arabic-3.jpg"] },
 
     // GRADE 6
     { grade: "g6", subject: "math",
@@ -157,10 +159,10 @@ window.IEE_CONFIG = {
       poster: "assets/videos/g6-germangame-poster.jpg",
       screenshots: ["assets/screens/g6-germangame-1.jpg", "assets/screens/g6-germangame-2.jpg", "assets/screens/g6-germangame-3.jpg"] },
     { grade: "g6", subject: "arabic",
-      description: "Grade 6 Arabic with every question from the performance and assessments book made interactive: instant correction, a read-aloud lesson review, a smart exam builder and progress tracking.",
-      benefits: ["Practise every question in the assessments book", "Know instantly whether each answer is right", "Build your own exam from the lessons you choose"],
+      description: "Grade 6 Arabic with the performance and assessments book made interactive, week by week in the same order: 779 auto-corrected questions, lesson explanations with infographics and read-aloud text, a word bank of more than 200 questions, an exam builder and progress tracking.",
+      benefits: ["Practise every question in the assessments book", "Know instantly whether each answer is right, then retry your mistakes", "Build your own exam from the lessons you choose"],
       // Features below are confirmed by the program's promotional video.
-      features: ["interactive", "autocorrect", "feedback", "audio", "quizzes", "progress"],
+      features: ["interactive", "autocorrect", "feedback", "audio", "visual", "quizzes", "practice", "progress"],
       appUrl: "https://arabic-g6.vercel.app/",
       video: "assets/videos/g6-arabic.mp4",
       poster: "assets/videos/g6-arabic-poster.jpg",
@@ -242,23 +244,25 @@ window.IEE_CONFIG = {
 
     // GRADE 9
     { grade: "g9", subject: "arabic",
-      description: "Grade 9 Arabic as an interactive program for practising grammar, reading and writing with instant correction.",
-      benefits: ["Practise every lesson interactively", "Know instantly whether each answer is right", "Revise before tests at your own pace"],
-      // ⚠ Confirm description, benefits and features against the real app.
-      features: ["interactive", "autocorrect", "practice"],
+      description: "Arabic Master for Grade 9, Term 1: 53 lessons with the text, explanation and vocabulary, comic-style infographics, the full assessments book with 746 questions, 938 exercises from the student book, seven model exams with correction, an exam builder and a results analysis.",
+      benefits: ["Understand each rule in a minute through a comic-style infographic", "See your mistake and the model answer straight away", "Build a timed exam, then master your mistakes notebook"],
+      // Features below are confirmed by the program's promotional video.
+      features: ["interactive", "visual", "autocorrect", "feedback", "quizzes", "practice", "progress"],
       appUrl: "https://arabic-grade-9-final.vercel.app/",
       video: "assets/videos/g9-arabic.mp4",
       poster: "assets/videos/g9-arabic-poster.jpg",
-      screenshots: [] },
+      screenshots: ["assets/screens/g9-arabic-1.jpg", "assets/screens/g9-arabic-2.jpg", "assets/screens/g9-arabic-3.jpg"] },
 
     // GRADE 10
     { grade: "g10", subject: "arabic",
-      description: "Grade 10 Arabic as an interactive program for practising grammar, reading and writing with instant correction.",
-      benefits: ["Practise every lesson interactively", "Know instantly whether each answer is right", "Revise before tests at your own pace"],
-      // ⚠ Confirm description, benefits and features against the real app.
-      features: ["interactive", "autocorrect", "practice"],
+      description: "Grade 10 (First Secondary) Arabic for Term 1 in one place: 51 lessons organised by branch, each with its text, a simplified explanation, vocabulary, an infographic and exercises, plus 12 weeks of assessments with instant correction, an exam builder and a full results analysis.",
+      benefits: ["Study 51 lessons organised by branch, from grammar to rhetoric", "See your mistake and the model answer straight away", "Build your own exam and get a report of strengths and weaknesses"],
+      // Features below are confirmed by the program's promotional video.
+      features: ["interactive", "visual", "autocorrect", "feedback", "quizzes", "practice", "progress"],
       appUrl: "https://arabic-g10.vercel.app/",
-      video: "", screenshots: [] }
+      video: "assets/videos/g10-arabic.mp4",
+      poster: "assets/videos/g10-arabic-poster.jpg",
+      screenshots: ["assets/screens/g10-arabic-1.jpg", "assets/screens/g10-arabic-2.jpg", "assets/screens/g10-arabic-3.jpg"] }
   ],
 
   /* Verified figures only. Leave empty to show the program counts (always true). */
