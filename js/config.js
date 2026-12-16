@@ -43,6 +43,7 @@ window.IEE_CONFIG = {
   grades: [
     { key: "g5", label: "Grade 5", short: "G5" },
     { key: "g6", label: "Grade 6", short: "G6" },
+    { key: "g7", label: "Grade 7", short: "G7" },
     { key: "g8", label: "Grade 8", short: "G8" },
     { key: "g9", label: "Grade 9", short: "G9" },
     { key: "g10", label: "Grade 10", short: "G10" }
@@ -173,6 +174,15 @@ window.IEE_CONFIG = {
       // ⚠ Confirm description, benefits and features against the real app.
       features: ["interactive", "audio", "practice"],
       appUrl: "https://quran-grade-6.vercel.app/",
+      video: "", screenshots: [] },
+
+    // GRADE 7
+    { grade: "g7", subject: "arabic",
+      description: "Grade 7 Arabic as an interactive program for practising grammar, reading and writing with instant correction.",
+      benefits: ["Practise every lesson interactively", "Know instantly whether each answer is right", "Revise before tests at your own pace"],
+      // ⚠ Confirm description, benefits and features against the real app.
+      features: ["interactive", "autocorrect", "practice"],
+      appUrl: "https://arabic-g7.vercel.app/",
       video: "", screenshots: [] },
 
     // GRADE 8
