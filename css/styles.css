@@ -61,14 +61,14 @@ button{font:inherit;cursor:pointer}
 /* ---------- Navigation ---------- */
 .nav{position:sticky;top:0;z-index:100;background:rgba(7,26,69,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08);transition:background .3s}
 .nav.scrolled{background:rgba(7,26,69,.97)}
-.nav-in{max-width:1320px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:10px max(3vw,16px)}
+.nav-in{max-width:1500px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:10px clamp(16px,3vw,48px)}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;flex:none}
 .brand img{width:52px;height:52px}
 .brand-txt{display:flex;flex-direction:column;line-height:1.1;font-family:var(--display)}
 .brand-txt b{font-weight:600;font-size:15px}
 .brand-txt small{font-size:13px;color:var(--cyan);font-weight:500}
 .links{display:flex;align-items:center;gap:2px;margin-inline-start:auto}
-.links a{position:relative;color:rgba(255,255,255,.82);text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap;padding:10px 8px;border-radius:8px;transition:color .2s}
+.links a{position:relative;flex:none;color:rgba(255,255,255,.82);text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap;padding:10px 8px;border-radius:8px;transition:color .2s}
 .links a::after{content:"";position:absolute;left:8px;right:8px;bottom:5px;height:2px;border-radius:2px;background:var(--cyan);transform:scaleX(0);transform-origin:left;transition:transform .25s}
 .links a:hover,.links a.active{color:#fff}
 .links a:hover::after,.links a.active::after{transform:scaleX(1)}
@@ -134,7 +134,7 @@ button{font:inherit;cursor:pointer}
 .f-badge small{font:500 12px var(--text)}
 @keyframes bob{50%{translate:0 -10px}}
 .hero-strip{position:relative;max-width:1240px;margin:clamp(36px,5vw,64px) auto 0;display:flex;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.12)}
-.hero-strip a{flex:1 1 0;display:flex;align-items:center;gap:10px;padding:18px 10px;color:rgba(255,255,255,.85);text-decoration:none;font:500 15px var(--display);border-inline-end:1px solid rgba(255,255,255,.08);transition:background .2s,color .2s}
+.hero-strip a{flex:1 1 0;min-width:min-content;display:flex;align-items:center;gap:10px;padding:18px 10px;color:rgba(255,255,255,.85);text-decoration:none;font:500 15px var(--display);border-inline-end:1px solid rgba(255,255,255,.08);transition:background .2s,color .2s}
 .hero-strip a:last-child{border-inline-end:0}
 .hero-strip a:hover{background:rgba(255,255,255,.06);color:#fff}
 .hero-strip i{width:10px;height:10px;border-radius:3px;flex:none;background:var(--c)}
@@ -396,12 +396,12 @@ button.shot:hover{transform:translateY(-3px)}
 @keyframes revealUp{from{opacity:0;transform:translateY(36px)}}
 
 /* ---------- Responsive ---------- */
-@media (max-width:1280px){
+@media (max-width:1500px){
   .links a{padding:10px 7px;font-size:13.5px}
   .links a::after{left:7px;right:7px}
   .brand-txt{display:none}
 }
-@media (max-width:1040px){
+@media (max-width:1250px){
   .burger{display:flex}
   .nav-wa{display:none}
   .brand-txt{display:flex}
@@ -410,6 +410,8 @@ button.shot:hover{transform:translateY(-3px)}
   .links a{padding:15px 4px;font-size:17px;border-bottom:1px solid rgba(255,255,255,.07)}
   .links a::after{display:none}
   .links .nav-wa-m{display:flex;margin-top:16px;border-bottom:0;padding:0 20px;justify-content:center}
+}
+@media (max-width:1040px){
   .hero-in{grid-template-columns:minmax(0,1fr)}
   .hero-strip a{flex:1 1 30%;border-bottom:1px solid rgba(255,255,255,.08)}
   .stage{height:clamp(340px,62vw,460px);max-width:680px;width:100%;margin:0 auto}
