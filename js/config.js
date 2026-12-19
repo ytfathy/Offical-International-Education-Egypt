@@ -22,7 +22,7 @@ window.IEE_CONFIG = {
     name: "International Education Egypt",
     shortName: "IEE",
     logo: "assets/iee-logo.png",           // exact official logo (proportional copy)
-    whatsappNumber: "[INSERT WHATSAPP NUMBER WITH COUNTRY CODE]", // e.g. "201001234567" (digits only)
+    whatsappNumber: "201002152024", // e.g. "201001234567" (digits only)
     whatsappTemplate: "Hello International Education Egypt, I am interested in the {program}. Please send me more information.",
     whatsappGeneral: "Hello International Education Egypt, I would like to know more about your interactive learning programs.",
     // Used by "Open app" when a program has no appUrl yet:
@@ -59,7 +59,8 @@ window.IEE_CONFIG = {
     { key: "arabic",  name: "Arabic",         nameAr: "اللغة العربية",    color: "#7A3FE0", icon: "arabic" },
     { key: "arsocial", name: "Arabic Social Studies", nameAr: "الدراسات الاجتماعية", color: "#0E9AA7", icon: "arsocial" },
     { key: "germangame", name: "German Game", nameAr: "لعبة الألماني", color: "#D6336C", icon: "germangame" },
-    { key: "quran", name: "Quran", nameAr: "القرآن الكريم", color: "#0B7A4B", icon: "quran" }
+    { key: "quran", name: "Quran", nameAr: "القرآن الكريم", color: "#0B7A4B", icon: "quran" },
+    { key: "bundle", name: "Review Bundle", nameAr: "باقة المراجعة", color: "#4338CA", icon: "bundle" }
   ],
 
   /* Master list of learning-experience features. Programs reference these keys. */
@@ -175,6 +176,13 @@ window.IEE_CONFIG = {
       features: ["interactive", "audio", "practice"],
       appUrl: "https://quran-grade-6.vercel.app/",
       video: "", screenshots: [] },
+    { grade: "g6", subject: "bundle",
+      description: "Grade 6 Review Bundle: revision gathered in one app, to go over what you have studied and get ready for tests and exams.",
+      benefits: ["Find your Grade 6 revision in one place", "Go over what you have already studied", "Prepare for tests and exams"],
+      // ⚠ Confirm description, benefits and features against the real app.
+      features: ["practice"],
+      appUrl: "https://review-bundle-g6.vercel.app/",
+      video: "", screenshots: [] },
 
     // GRADE 7
     { grade: "g7", subject: "arabic",
@@ -259,6 +267,13 @@ window.IEE_CONFIG = {
       // ⚠ Confirm description, benefits and features against the real app.
       features: ["interactive", "audio", "practice"],
       appUrl: "https://quran-g8.vercel.app/",
+      video: "", screenshots: [] },
+    { grade: "g8", subject: "bundle",
+      description: "Grade 8 Review Bundle: revision gathered in one app, to go over what you have studied and get ready for tests and exams.",
+      benefits: ["Find your Grade 8 revision in one place", "Go over what you have already studied", "Prepare for tests and exams"],
+      // ⚠ Confirm description, benefits and features against the real app.
+      features: ["practice"],
+      appUrl: "https://review-bundle-g8.vercel.app/",
       video: "", screenshots: [] },
 
     // GRADE 9

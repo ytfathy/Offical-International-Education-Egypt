@@ -107,6 +107,9 @@
       updateArrows(g.key);
     });
   }
+  // Review Bundle layer: every grade's bundle in one rail, whatever the subject filter
+  const RAILS = [...C.grades.map(g => g.key), "bundle"];
+  $("#rail-bundle").innerHTML = PROGRAMS.filter(p => p.subject === "bundle").map(cardHTML).join("");
   function updateArrows(key) {
     const rail = $(`#rail-${key}`);
     if (!rail) return;
@@ -121,11 +124,11 @@
     const step = card ? card.getBoundingClientRect().width + 18 : 340;
     rail.scrollBy({ left: +b.dataset.dir * step, behavior: reduced ? "auto" : "smooth" });
   }));
-  C.grades.forEach(g => {
-    const rail = $(`#rail-${g.key}`);
-    if (rail) rail.addEventListener("scroll", () => updateArrows(g.key), { passive: true });
+  RAILS.forEach(key => {
+    const rail = $(`#rail-${key}`);
+    if (rail) rail.addEventListener("scroll", () => updateArrows(key), { passive: true });
   });
-  const railsRO = new ResizeObserver(() => C.grades.forEach(g => updateArrows(g.key)));
+  const railsRO = new ResizeObserver(() => RAILS.forEach(updateArrows));
   $$(".rail").forEach(r => railsRO.observe(r));
 
   // subject filters
@@ -392,7 +395,7 @@
   /* ---------------- Stats + testimonials ---------------- */
   const stats = C.stats && C.stats.length ? C.stats : [
     { value: C.grades.length, label: "Grade levels" },
-    { value: new Set(PROGRAMS.map(p => p.subject)).size, label: "Subjects" },
+    { value: new Set(PROGRAMS.map(p => p.subject).filter(k => k !== "bundle")).size, label: "Subjects" },
     { value: PROGRAMS.length, label: "Interactive programs" }
   ];
   $("#stats").innerHTML = stats.map(s => `<div class="stat"><b data-to="${+s.value}" data-suffix="${esc(s.suffix || "")}">${+s.value}${esc(s.suffix || "")}</b><span>${esc(s.label)}</span></div>`).join("");
@@ -467,7 +470,7 @@
   document.addEventListener("keydown", e => { if (e.key === "Escape" && links.classList.contains("open")) { setMenu(false); burger.focus(); } });
   addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY > 20), { passive: true });
 
-  const sections = ["home", "programs", "grade-5", "grade-6", "grade-7", "grade-8", "grade-9", "grade-10", "features", "about", "contact"].map(id => document.getElementById(id)).filter(Boolean);
+  const sections = ["home", "programs", "grade-5", "grade-6", "grade-7", "grade-8", "grade-9", "grade-10", "review-bundle", "features", "about", "contact"].map(id => document.getElementById(id)).filter(Boolean);
   const navIO = new IntersectionObserver(es => {
     es.forEach(en => {
       if (!en.isIntersecting) return;
