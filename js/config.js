@@ -181,7 +181,7 @@ window.IEE_CONFIG = {
       benefits: ["Find your Grade 6 revision in one place", "Go over what you have already studied", "Prepare for tests and exams"],
       // ⚠ Confirm description, benefits and features against the real app.
       features: ["practice"],
-      appUrl: "https://review-bundle-g6.vercel.app/",
+      appUrl: "https://review-bundle-g6.vercel.app/demo.html",
       video: "", screenshots: [] },
 
     // GRADE 7
