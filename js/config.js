@@ -35,7 +35,7 @@ window.IEE_CONFIG = {
       facebook: "",
       instagram: "",
       youtube: "",
-      tiktok: "",
+      tiktok: "https://www.tiktok.com/@intern._education_egypt",
       linkedin: ""
     }
   },

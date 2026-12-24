@@ -457,9 +457,10 @@
     tiktok: '<path fill="currentColor" d="M15.5 3c.4 2.3 1.8 3.7 4 4v3.2a7.3 7.3 0 0 1-4-1.3v6.4A5.7 5.7 0 1 1 9.8 9.6v3.3a2.5 2.5 0 1 0 2.5 2.5V3z"/>',
     linkedin: '<path fill="currentColor" d="M4 9h3.5v11H4zM5.8 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM9.5 9H13v1.6c.6-1 1.8-1.9 3.6-1.9 3.4 0 4 2.2 4 5.1V20H17v-5.4c0-1.3 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8V20H9.5z"/>'
   };
+  const SOC_NAME = { facebook: "Facebook", instagram: "Instagram", youtube: "YouTube", tiktok: "TikTok", linkedin: "LinkedIn" };
   const soc = Object.entries(C.site.social || {}).filter(([k, v]) => v && SOC[k] && /^https?:\/\//.test(v));
   $("#socials").innerHTML = soc.length
-    ? soc.map(([k, v]) => `<a href="${esc(v)}" target="_blank" rel="noopener" aria-label="International Education Egypt on ${k[0].toUpperCase() + k.slice(1)}"><svg viewBox="0 0 24 24" aria-hidden="true">${SOC[k]}</svg></a>`).join("")
+    ? soc.map(([k, v]) => `<a href="${esc(v)}" target="_blank" rel="noopener" aria-label="International Education Egypt on ${SOC_NAME[k]}"><svg viewBox="0 0 24 24" aria-hidden="true">${SOC[k]}</svg>${SOC_NAME[k]}</a>`).join("")
     : C.site.showEditorHints ? '<p class="hint">Social links appear here once added to <code>social</code> in js/config.js.</p>' : "";
 
   /* ---------------- Navigation ---------------- */
