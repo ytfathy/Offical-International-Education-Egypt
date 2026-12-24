@@ -197,14 +197,14 @@
   vm.addEventListener("click", e => { if (e.target === vm) closeVideo(); });
 
   /* ---------------- Video showcase grid ---------------- */
+  const WITH_VIDEO = PROGRAMS.filter(p => p.video);
   let vFilter = "all";
   $("#videoFilters").innerHTML = `<button class="chip" data-vf="all" aria-pressed="true">All grades</button>` +
-    C.grades.map(g => `<button class="chip" data-vf="${g.key}" aria-pressed="false">${esc(g.label)}</button>`).join("");
+    C.grades.filter(g => WITH_VIDEO.some(p => p.grade === g.key)).map(g => `<button class="chip" data-vf="${g.key}" aria-pressed="false">${esc(g.label)}</button>`).join("");
   function renderVideos() {
-    $("#videoGrid").innerHTML = PROGRAMS.filter(p => vFilter === "all" || p.grade === vFilter).map(p => `
+    $("#videoGrid").innerHTML = WITH_VIDEO.filter(p => vFilter === "all" || p.grade === vFilter).map(p => `
       <button class="vthumb reveal" data-video="${p.id}" style="--c:${p.s.color}" aria-label="Play the ${esc(p.title)} video">
         ${p.poster ? `<img class="v-poster" src="${esc(p.poster)}" alt="" loading="lazy">` : pattern(p.subject) + icon(p.subject, "v-ic")}
-        ${p.video ? "" : '<span class="v-soon">Video coming soon</span>'}
         <span class="v-play">${playSvg}</span>
         <span class="v-meta"><b>${esc(p.s.name)}</b><small>${esc(p.g.label)}</small></span>
       </button>`).join("");
@@ -412,7 +412,7 @@
   const T = C.testimonials || [];
   $("#testimonials").innerHTML = T.length
     ? `<h3 style="margin-bottom:16px">What parents say</h3><div class="testi-grid">${T.map(t => `<figure class="testi"><blockquote>“${esc(t.quote)}”</blockquote><p><b>${esc(t.name)}</b>${t.detail ? " · " + esc(t.detail) : ""}</p></figure>`).join("")}</div>`
-    : C.site.showEditorHints ? `<p class="hint"><b>Parent testimonials:</b> this space will show authentic parent feedback once it's added to <code>testimonials</code> in js/config.js. Verified figures can be added to <code>stats</code>.</p>` : "";
+    : "";
 
   /* ---------------- Contact form ---------------- */
   const gSel = $("#askGrade"), sSel = $("#askSubject"), nIn = $("#askName"), iSel = $("#askIntent");
