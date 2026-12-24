@@ -30,7 +30,7 @@ window.IEE_CONFIG = {
     email: "",                              // optional, e.g. "info@example.com"
     // Shows small editor notes (missing video, missing testimonials, etc.).
     // Set to false before going live.
-    showEditorHints: true,
+    showEditorHints: false,
     social: {
       facebook: "",
       instagram: "",
